@@ -4,7 +4,7 @@ Daily Java problem-solving practice and LeetCode solutions for SDET interview pr
 
 ## Progress
 
-- Total problems solved: 2
+- Total problems solved: 3
 - Easy: 0; Medium: 0; Hard: 0
 - 60-day challenge: 0/60 distinct submission days recorded
 
@@ -18,3 +18,4 @@ Daily Java problem-solving practice and LeetCode solutions for SDET interview pr
 | --- | --- | --- | --- |
 | 1 | [Two-Sum](solutions/0001-two-sum/Solution.java) | — | [Notes](solutions/0001-two-sum/NOTES.md) |
 | 9 | [Palindrome Number](solutions/0009-palindrome-number/Solution.java) | — | [Notes](solutions/0009-palindrome-number/NOTES.md) |
+| 242 | [Valid Anagram](solutions/0242-valid-anagram/Solution.java) | — | [Notes](solutions/0242-valid-anagram/NOTES.md) |
