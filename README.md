@@ -4,9 +4,9 @@ Daily Java problem-solving practice and LeetCode solutions for SDET interview pr
 
 ## Progress
 
-- Total problems solved: 6
+- Total problems solved: 7
 - Easy: 0; Medium: 0; Hard: 0
-- 60-day challenge: 2/60 distinct submission days recorded
+- 60-day challenge: 3/60 distinct submission days recorded
 
 ## Topics
 
@@ -22,3 +22,4 @@ Daily Java problem-solving practice and LeetCode solutions for SDET interview pr
 | 242 | [Valid Anagram](solutions/0242-valid-anagram/Solution.java) | — | [Notes](solutions/0242-valid-anagram/NOTES.md) |
 | 344 | [Reverse String](solutions/0344-reverse-string/Solution.java) | — | [Notes](solutions/0344-reverse-string/NOTES.md) |
 | — | [Best Time to Buy and Sell Stock](solutions/unknown-best-time-to-buy-and-sell-stock/Solution.java) | — | [Notes](solutions/unknown-best-time-to-buy-and-sell-stock/NOTES.md) |
+| — | [Valid Parentheses](solutions/unknown-valid-parentheses/Solution.java) | — | [Notes](solutions/unknown-valid-parentheses/NOTES.md) |
