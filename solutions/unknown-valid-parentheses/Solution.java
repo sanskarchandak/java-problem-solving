@@ -1,26 +1,26 @@
-1class Solution {
-2    public boolean isValid(String s) 
-3    {
-4        Deque<Character> stack = new ArrayDeque<>();
-5        for(int i =0 ; i < s.length(); i++)
-6        {
-7            char ch = s.charAt(i);
-8            if(ch == '(' || ch == '[' || ch == '{') 
-9            {
-10              stack.push(ch);
-11            }else if( stack.isEmpty())
-12            {
-13                return false;
-14            }else{        
-15            char top = stack.peek();
-16            if((top == '(' && ch == ')') ||(top == '[' && ch == ']') || (top == '{' && ch == '}') )
-17            {
-18               stack.pop();
-19            }else{
-20                return false;
-21            }
-22            }
-23        }
-24       return stack.isEmpty();
-25    }
-26}
+class Solution {
+    public boolean isValid(String s) 
+    {
+        Deque<Character> stack = new ArrayDeque<>();
+        for(int i =0 ; i < s.length(); i++)
+        {
+            char ch = s.charAt(i);
+            if(ch == '(' || ch == '[' || ch == '{') 
+            {
+              stack.push(ch);
+            }else if( stack.isEmpty())
+            {
+                return false;
+            }else{        
+            char top = stack.peek();
+            if((top == '(' && ch == ')') ||(top == '[' && ch == ']') || (top == '{' && ch == '}') )
+            {
+               stack.pop();
+            }else{
+                return false;
+            }
+            }
+        }
+       return stack.isEmpty();
+    }
+}
