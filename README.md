@@ -4,13 +4,13 @@ Daily Java problem-solving practice and LeetCode solutions for SDET interview pr
 
 ## Progress
 
-- Total problems solved: 10
+- Total problems solved: 11
 - Easy: 0; Medium: 0; Hard: 0
 - 60-day challenge: 3/60 distinct submission days recorded
 
 ## Topics
 
-- No topic data yet
+- Boyer–Moore voting algorihtm: 1
 
 ## Problem index
 
@@ -18,6 +18,7 @@ Daily Java problem-solving practice and LeetCode solutions for SDET interview pr
 | --- | --- | --- | --- |
 | 1 | [Two-Sum](solutions/0001-two-sum/Solution.java) | — | [Notes](solutions/0001-two-sum/NOTES.md) |
 | 9 | [Palindrome Number](solutions/0009-palindrome-number/Solution.java) | — | [Notes](solutions/0009-palindrome-number/NOTES.md) |
+| 169 | [Majority Element](solutions/0169-majority-element/Solution.java) | — | [Notes](solutions/0169-majority-element/NOTES.md) |
 | 217 | [Contains Duplicate](solutions/0217-contains-duplicate/Solution.java) | — | [Notes](solutions/0217-contains-duplicate/NOTES.md) |
 | 242 | [Valid Anagram](solutions/0242-valid-anagram/Solution.java) | — | [Notes](solutions/0242-valid-anagram/NOTES.md) |
 | 283 | [Move Zeroes](solutions/0283-move-zeroes/Solution.java) | — | [Notes](solutions/0283-move-zeroes/NOTES.md) |
